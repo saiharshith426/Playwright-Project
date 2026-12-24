@@ -1,0 +1,18 @@
+
+# Virtual environments
+.venv/
+playwright-env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Test results and reports
+allure-results/
+allure-report/
+screenshots/
+test-results/
+
+# IDE
+.vscode/
