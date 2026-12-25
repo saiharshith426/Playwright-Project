@@ -28,3 +28,18 @@ def test_verify_books_navigation(page: Page, app_url):
     home_page.books_link.click()
 
     expect(page).to_have_url("https://demowebshop.tricentis.com/books")
+
+def test_verify_homepage_logo(page: Page, app_url):
+    home_page = HomePage(page, app_url)
+
+    home_page.open_homepage()
+
+    expect(home_page.logo).to_be_visible()
+
+def test_verify_books_page_heading(page: Page, app_url):
+    home_page = HomePage(page, app_url)
+
+    home_page.open_homepage()
+    home_page.books_link.click()
+
+    expect(page.locator("h1")).to_have_text("Books")
