@@ -45,3 +45,9 @@ class RegisterPage:
         
     def select_male(self):
         self.male_radio.check()
+    
+    def select_female(self):
+        self.female_radio.check()
+
+    def logout(self):
+        self.page.get_by_role("link", name="Log out").click()

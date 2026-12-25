@@ -27,3 +27,8 @@ def pytest_runtest_makereport(item, call):
             page.screenshot(path=screenshot_path)
 
             print(f"\nScreenshot saved: {screenshot_path}")
+
+            
+#  python -m pytest --alluredir=allure-results
+#   allure generate allure-results -o allure-report --clean
+#  allure open allure-report
