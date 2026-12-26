@@ -2,7 +2,7 @@
 
 This is my beginner-level automation testing project using **Python, Playwright, and Pytest**.
 
-I created this project to practice web automation and understand how to build test cases using the Page Object Model (POM).
+I created this project to practise web automation and understand how to build reusable test cases using the Page Object Model (POM).
 
 ### Website Tested
 [Tricentis Demo Web Shop](https://demowebshop.tricentis.com/)
@@ -12,8 +12,9 @@ I created this project to practice web automation and understand how to build te
 - Playwright
 - Pytest
 - Page Object Model (POM)
-- Allure Reports
+- Claude AI and Playwright MCP
 - Git & GitHub
+- Jenkins
 
 ### Test Scenarios
 - Home page
@@ -24,14 +25,22 @@ I created this project to practice web automation and understand how to build te
 - Shopping cart
 - Guest checkout
 
+### AI-Assisted Testing
+- Generated registration test cases using Claude AI.
+- Used Playwright MCP for browser inspection and locator identification.
+- Maintained test case documentation in Excel.
+
 ### Project Structure
 ```text
 Python-Playwright/
+├── ai_testing/
 ├── pages/
 ├── tests/
+├── screenshots/
 ├── conftest.py
 ├── pytest.ini
 ├── requirements.txt
+├── Jenkinsfile
 └── README.md
 ```
 
@@ -55,8 +64,15 @@ Run all tests:
 python -m pytest
 ```
 
-### Test Results
+### CI/CD – Jenkins
+- Connected the GitHub repository to Jenkins.
+- Configured a Jenkins pipeline using Jenkinsfile.
+- Automated test execution through Jenkins.
+- Published HTML test reports and archived build artifacts.
 
-Currently, the project contains **18 test cases**, and all 18 are passing.
+### Test Results
+- **26 automated test cases**
+- Latest Jenkins build: **Build #7 – SUCCESS**
+- 26 passed, 0 failed.
 
 This project is part of my learning journey in software testing and automation.
